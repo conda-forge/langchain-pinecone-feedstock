@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.13"
+  version: "0.3.0"
 
 package:
   name: langchain-pinecone
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langchain-pinecone/langchain_pinecone-${{ version }}.tar.gz
-  sha256: 294a6da7e1a81d5805060e37639d3e4fb72cb239d651a34a4d1f81ba096f473a
+  sha256: f0b4cfbbd99cd4f95fc54f06e6f0f2dd90fe015314da68982cd85e897394908b
 
 build:
   number: 0
